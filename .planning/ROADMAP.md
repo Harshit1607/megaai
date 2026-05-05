@@ -11,18 +11,18 @@
 ## Phase 2: Face Detection & Image Processing
 **Goal**: Implement face detection and ROI drawing without OpenCV.
 
-- [ ] Integrate Mediapipe Face Detection model.
-- [ ] Implement ROI calculation logic (axis-aligned minimal bounding box).
-- [ ] Implement frame drawing utility using Pillow (PIL).
-- [ ] Create unit tests for detection accuracy and drawing logic.
+- [x] Integrate Mediapipe Face Detection model.
+- [x] Implement ROI calculation logic (axis-aligned minimal bounding box).
+- [x] Implement frame drawing utility using Pillow (PIL).
+- [x] Create unit tests for detection accuracy and drawing logic.
 
 ## Phase 3: API & Real-time Processing
 **Goal**: Build the video processing pipeline and public endpoints.
 
-- [ ] Implement `POST /video/feed` for frame ingestion and processing.
-- [ ] Implement `GET /video/stream` for MJPEG-style video serving.
-- [ ] Implement `GET /roi/data` for retrieving detection history.
-- [ ] Ensure proper error handling for missing faces or invalid frames.
+- [x] Implement `POST /video/feed` for frame ingestion and processing.
+- [x] Implement `GET /video/stream` for MJPEG-style video serving.
+- [x] Implement `GET /roi/data` for retrieving detection history.
+- [x] Ensure proper error handling for missing faces or invalid frames.
 
 ## Phase 4: Frontend Dashboard
 **Goal**: Create a premium UI to display the feed and data.
@@ -41,4 +41,4 @@
 - [ ] Conduct final UAT to verify all constraints (especially No-OpenCV).
 
 ---
-*Last updated: 2026-05-05 after Phase 1 completion*
+*Last updated: 2026-05-06 after Phase 3 completion*

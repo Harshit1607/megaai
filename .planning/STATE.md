@@ -5,7 +5,7 @@
 See: .planning/PROJECT.md (updated 2026-05-05)
 
 **Core value**: Reliable, low-latency face tracking and ROI data extraction without dependency on the OpenCV Python library.
-**Current focus**: Phase 2: Face Detection & ROI Logic
+**Current focus**: Phase 4: Frontend Dashboard
 
 ## Milestones
 
@@ -13,23 +13,23 @@ See: .planning/PROJECT.md (updated 2026-05-05)
 
 ## Active Workstream
 
-- **Tracking Logic**: Implementing Mediapipe detection and Pillow drawing.
+- **Frontend UI**: Implementing Glassmorphism dashboard and data integration.
 
 ## Phase Progress
 
 | Phase | Status | Progress |
 | :--- | :--- | :--- |
 | Phase 1: Infrastructure & Foundation | ✅ Done | 100% |
-| Phase 2: Face Detection & ROI Logic | 🏗️ Active | 0% |
-| Phase 3: Streaming & Serving | ⏳ Pending | 0% |
-| Phase 4: Frontend Dashboard | ⏳ Pending | 0% |
+| Phase 2: Face Detection & ROI Logic | ✅ Done | 100% |
+| Phase 3: Streaming & Serving | ✅ Done | 100% |
+| Phase 4: Frontend Dashboard | 🏗️ Active | 0% |
 | Phase 5: Polish & Deployment | ⏳ Pending | 0% |
 
 ## Status Summary
 
-- **Phase 1**: Completed (Skeleton, DB, Docker setup).
-- **Current activity**: Preparing Phase 2 plan.
-- **Last activity**: Completed Wave 4 of Phase 1 (Frontend bootstrap).
+- **Phase 3**: Completed (MJPEG streaming, ingestion pipeline).
+- **Current activity**: Ready to implement Phase 4 UI.
+- **Last activity**: Implemented StreamManager and video endpoints.
 
 ---
-*Last updated: 2026-05-05 after Phase 1 completion*
+*Last updated: 2026-05-06 after Phase 3 completion*
