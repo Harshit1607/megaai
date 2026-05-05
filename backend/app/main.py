@@ -2,6 +2,8 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from app.core.config import settings
 from app.api.v1.endpoints.detect import router as detect_router
+from app.api.v1.endpoints.video import router as video_router
+from app.api.v1.endpoints.roi import router as roi_router
 
 app = FastAPI(
     title="VisionTrack Face API",
@@ -19,6 +21,8 @@ app.add_middleware(
 )
 
 app.include_router(detect_router, prefix="/api/v1/detect", tags=["detection"])
+app.include_router(video_router, prefix="/api/v1/video", tags=["video"])
+app.include_router(roi_router, prefix="/api/v1/roi", tags=["roi"])
 
 @app.get("/health")
 async def health_check():
