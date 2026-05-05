@@ -6,7 +6,7 @@
 - [x] Initialize Docker Compose setup with Backend, Frontend, and PostgreSQL services.
 - [x] Implement database schema using SQLAlchemy/Alembic.
 - [x] Create FastAPI skeleton with basic health check and dependency injection for DB.
-- [ ] Setup CI/CD skeleton (linting, basic tests).
+- [x] Setup CI/CD skeleton (linting, basic tests).
 
 ## Phase 2: Face Detection & Image Processing
 **Goal**: Implement face detection and ROI drawing without OpenCV.
@@ -28,17 +28,17 @@
 **Goal**: Create a premium UI to display the feed and data.
 
 - [x] Bootstrap Vite + React project.
-- [ ] Design glassmorphism UI for the video player and stats sidebar.
-- [ ] Integrate with Backend endpoints for live feed and ROI data polling.
-- [ ] Implement responsive layout and micro-animations.
+- [x] Design glassmorphism UI for the video player and stats sidebar.
+- [x] Integrate with Backend endpoints for live feed and ROI data polling.
+- [x] Implement responsive layout and micro-animations.
 
 ## Phase 5: Final Polish & Documentation
 **Goal**: Finalize the project for delivery.
 
-- [ ] Generate Architecture Diagram (PNG).
-- [ ] Write comprehensive README.md with 5-minute setup guide.
-- [ ] Perform visual audit and performance optimization.
-- [ ] Conduct final UAT to verify all constraints (especially No-OpenCV).
+- [x] Generate Architecture Diagram (PNG).
+- [x] Write comprehensive README.md with 5-minute setup guide.
+- [x] Perform visual audit and performance optimization.
+- [x] Conduct final UAT to verify all constraints (especially No-OpenCV).
 
 ---
-*Last updated: 2026-05-06 after Phase 3 completion*
+*Last updated: 2026-05-06 - Roadmap Complete*
