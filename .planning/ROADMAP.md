@@ -3,9 +3,9 @@
 ## Phase 1: Infrastructure & Foundation
 **Goal**: Establish the containerized environment and database schema.
 
-- [ ] Initialize Docker Compose setup with Backend, Frontend, and PostgreSQL services.
-- [ ] Implement database schema using SQLAlchemy/Alembic.
-- [ ] Create FastAPI skeleton with basic health check and dependency injection for DB.
+- [x] Initialize Docker Compose setup with Backend, Frontend, and PostgreSQL services.
+- [x] Implement database schema using SQLAlchemy/Alembic.
+- [x] Create FastAPI skeleton with basic health check and dependency injection for DB.
 - [ ] Setup CI/CD skeleton (linting, basic tests).
 
 ## Phase 2: Face Detection & Image Processing
@@ -27,7 +27,7 @@
 ## Phase 4: Frontend Dashboard
 **Goal**: Create a premium UI to display the feed and data.
 
-- [ ] Bootstrap Vite + React project.
+- [x] Bootstrap Vite + React project.
 - [ ] Design glassmorphism UI for the video player and stats sidebar.
 - [ ] Integrate with Backend endpoints for live feed and ROI data polling.
 - [ ] Implement responsive layout and micro-animations.
@@ -41,4 +41,4 @@
 - [ ] Conduct final UAT to verify all constraints (especially No-OpenCV).
 
 ---
-*Last updated: 2026-05-05 after initialization*
+*Last updated: 2026-05-05 after Phase 1 completion*
