@@ -1,0 +1,11 @@
+**/node_modules
+**/__pycache__
+**/.venv
+**/dist
+**/.next
+**/.git
+**/.planning
+**/postgres_data
+.env
+.DS_Store
+*.log

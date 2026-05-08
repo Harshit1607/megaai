@@ -2,6 +2,11 @@ FROM node:20-slim
 
 WORKDIR /app
 
-# We will initialize the frontend in Wave 4
-# For now, this is just a placeholder
+COPY frontend/package*.json ./
+RUN npm install
+
+COPY frontend/ .
+
+EXPOSE 5173
+
 CMD ["npm", "run", "dev", "--", "--host", "0.0.0.0"]

@@ -53,6 +53,7 @@ services:
       - visiontrack_net
     volumes:
       - ./frontend:/app
+      - /app/node_modules
 
 networks:
   visiontrack_net:
