@@ -9,11 +9,9 @@ sqlalchemy[asyncio]>=2.0.25
 asyncpg>=0.29.0
 alembic>=1.13.1
 
-# Computer Vision (Phase 2 readiness)
-mediapipe>=0.10.11
+mediapipe
 Pillow>=10.2.0
-# Dummy dependency to satisfy mediapipe headless
-opencv-python-headless>=4.9.0.80
+
 
 # Testing & Dev
 pytest>=8.0.0
